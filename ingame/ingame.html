@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href=".style.css">
+    <link rel="stylesheet" href="ingame.css">
+    <link rel="shortcut icon" href="/img/werwird.webp" type="image/x-icon">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20,400,0,0&icon_names=home" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Who wants to be a millionaire!</title>
+</head>
+
+<body>
+    <header>WER WIRD MILLIONÄR</header>
+    <main>
+        <div id="blockClicking"></div>
+        <div id="loosingAnimationDiv">
+            <div id="slideInLeft"></div>
+            <div id="slideInRight"></div>
+            <div id="summary">
+                <div id="title">Spiel vorbei</div>
+                <div id="questionCount"></div>
+                <button id="back" onclick="(goBack())"><-- Back</button>
+            </div>
+        </div>
+        <div id="question">
+            <div id="questionText"></div>
+        </div>
+        <div id="answers">
+            <div id="goBackBtn" onclick="goBack()"><span class="material-symbols-outlined">
+                    home
+                </span></div>
+            <div id="timer">01:00</div>
+            <div id="a1Container" class="aContainer">
+                <div class="a" id="a1" onclick="checkAnswer(id)"></div>
+            </div>
+            <div id="a2Container" class="aContainer">
+                <div class="a" id="a2" onclick="checkAnswer(id)"></div>
+            </div>
+            <div id="a3Container" class="aContainer">
+                <div class="a" id="a3" onclick="checkAnswer(id)"></div>
+            </div>
+            <div id="a4Container" class="aContainer">
+                <div class="a" id="a4" onclick="checkAnswer(id)"></div>
+            </div>
+        </div>
+        <div id="status"></div>
+    </main>
+    <footer>Clara-Fey Edition</footer>
+    <script src="ingame.js"></script>
+</body>
+
+</html>
